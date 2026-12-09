@@ -3,15 +3,14 @@
 **Name:** Sharath Valishetty<br>
 **Course:** CIS-5523 Applied AI: Solutions for Business and Technology, Southwest Baptist University, Fall 2026<br>
 
-## Projects completed in this course
-
-- Project 1 Chapter 1: Machine Learning Review
-- Project 2 Chapter 3: Classification
-- Project 3 Chapter 5: Support Vector Machines
-- Project 4 Chapter 6: Decision Trees
-- Project 5 Chapter 8: Dimensionality Reduction
-- Project 6 Chapter 10: Artificial Neural Networks
-- Project 7 Chapter 16: Natural Language Processing
+Projects completed in this course:<br>
+Project 1 Chapter 1: Machine Learning Review<br>
+Project 2 Chapter 3: Classification<br>
+Project 3 Chapter 5: Support Vector Machines<br>
+Project 4 Chapter 6: Decision Trees<br>
+Project 5 Chapter 8: Dimensionality Reduction<br>
+Project 6 Chapter 10: Artificial Neural Networks<br>
+Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks
 
